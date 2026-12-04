@@ -72,5 +72,18 @@ python -m streamlit run app.py
 ```
 
 ## Tech
-**Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, matplotlib, yfinance, Streamlit.
+Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, matplotlib, yfinance, Streamlit.
 # 
+
+## Author
+
+Created by **Syeda Fatima Naqvi** as a portfolio project.
+
+---
+
+## License
+
+This project is available for educational and personal use.
+
+You may modify the project for your own requirements. If you redistribute or significantly modify the project, please provide appropriate attribution.
+e
